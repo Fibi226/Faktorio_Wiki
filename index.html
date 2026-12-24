@@ -4,6 +4,9 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Factorio Вікі: довідник інженера</title>
+  <link rel="stylesheet" href="https://code.jquery.com/ui/1.13.3/themes/smoothness/jquery-ui.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/unitegallery@1.7.28/dist/css/unite-gallery.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/unitegallery@1.7.28/dist/themes/video/skin-right-thumb.css">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -33,6 +36,14 @@
         <li><a href="https://factorio.com" target="_blank">Офіційний сайт</a></li>
         <li><a href="https://wiki.factorio.com" target="_blank">Офіційна вікі</a></li>
       </ul>
+      <h3>Поділитися</h3>
+      <a class="share" id="fb" target="_blank">Facebook</a>
+      <a class="share" id="tw" target="_blank">Twitter (X)</a>
+      <a class="share" id="pin" target="_blank">Pinterest</a>
+      <a class="share" href="https://www.instagram.com/" target="_blank">Instagram</a>
+      <h3>Годинник (Львів)</h3><div id="clock"></div>
+      <h3>Погода у Львові</h3><div id="weather">Завантаження…</div>
+      <h3>Курс НБУ</h3><div id="rates">Завантаження…</div>
     </aside>
 
     <main>
@@ -76,9 +87,50 @@
           <li class="yellow">Допоміжний (жовтий)</li>
         </ul>
       </section>
+
+      <section>
+        <h2>Корисно знати</h2>
+        <div id="tabs">
+          <ul><li><a href="#t1">Енергія</a></li><li><a href="#t2">Оборона</a></li></ul>
+          <div id="t1">Спочатку працюють парові машини, пізніше можна перейти на сонячні панелі чи атомну енергію.</div>
+          <div id="t2">Забруднення від заводу приваблює кусак, тому біля бази став турелі.</div>
+        </div>
+        <p>Дата наступної ігрової сесії: <input type="text" id="date"></p>
+        <div id="acc">
+          <h3>Чи можна грати вдвох?</h3><div>Так, є спільна гра по мережі.</div>
+          <h3>Що таке Space Age?</h3><div>Доповнення з космічними платформами та новими планетами.</div>
+        </div>
+      </section>
+
+      <section>
+        <h2>Фотогалерея</h2>
+        <div id="gallery" style="display:none">
+          <img src="img/1.jpg" data-image="img/1.jpg" alt="Мій завод 1">
+          <img src="img/2.jpg" data-image="img/2.jpg" alt="Мій завод 2">
+          <img src="img/3.jpg" data-image="img/3.jpg" alt="Мій завод 3">
+        </div>
+        <h2>Слайдер фото</h2>
+        <div id="slider" style="display:none">
+          <img src="img/1.jpg" data-image="img/1.jpg" alt="Мій завод 1">
+          <img src="img/2.jpg" data-image="img/2.jpg" alt="Мій завод 2">
+          <img src="img/3.jpg" data-image="img/3.jpg" alt="Мій завод 3">
+        </div>
+        <h2>Слайдер відео</h2>
+        <div id="videos" style="display:none">
+          <!-- data-videoid: те, що стоїть після v= в адресі YouTube. Скопіюй рядок, щоб додати ще відео -->
+          <div data-type="youtube" data-title="Factorio" data-videoid="J8SBp4SyvLc"></div>
+        </div>
+      </section>
     </main>
   </div>
 
   <footer>Навчальний фанатський сайт, не пов’язаний із Wube Software. © 2026</footer>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://code.jquery.com/ui/1.13.3/jquery-ui.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/unitegallery@1.7.28/dist/js/unitegallery.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/unitegallery@1.7.28/dist/themes/tiles/ug-theme-tiles.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/unitegallery@1.7.28/dist/themes/slider/ug-theme-slider.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/unitegallery@1.7.28/dist/themes/video/ug-theme-video.js"></script>
+  <script src="script.js"></script>
 </body>
 </html>

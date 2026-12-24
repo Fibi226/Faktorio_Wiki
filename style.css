@@ -27,3 +27,7 @@ th { background:var(--panel); }
 iframe { max-width:100%; }
 footer { background:var(--steel); text-align:center; padding:15px; }
 .gear { float:right; width:120px; max-width:30%; margin:0 0 10px 20px; }
+.share { display:block; margin:5px 0; padding:6px 10px; background:var(--panel); text-decoration:none; }
+.ui-widget { font-family:"Segoe UI",Arial,sans-serif; font-size:15px; }
+.ui-widget-header { background:var(--orange); color:#111; }
+.ui-widget-content { background:var(--panel); color:var(--text); }
