@@ -1,0 +1,29 @@
+:root { --steel:#2b2b2e; --panel:#3a3a3e; --orange:#f29f2b; --text:#eae6de; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin:0; font-family:"Segoe UI",Arial,sans-serif; line-height:1.6; background:#1f1f22; color:var(--text); }
+header { background:var(--steel); padding:15px 20px; }
+.logo { height:70px; max-width:100%; }
+.banner { display:block; width:100%; max-height:300px; object-fit:cover; margin-top:10px; }
+/* жовто-чорна смуга, як попереджувальна розмітка на заводі */
+nav { background:var(--panel); padding:10px 20px; border-top:8px solid;
+  border-image:repeating-linear-gradient(45deg,var(--orange) 0 14px,#111 14px 28px) 8; }
+nav a { display:inline-block; margin-right:20px; font-weight:bold; }
+a { color:var(--orange); }
+a:hover { color:#ffd28a; }
+.wrap { display:flex; flex-wrap:wrap; gap:20px; max-width:1100px; margin:auto; padding:20px; }
+aside { flex:1 1 220px; align-self:flex-start; background:var(--steel); padding:15px; }
+main { flex:4 1 500px; min-width:0; background:var(--steel); padding:20px; }
+h1, h2, h3 { color:var(--orange); line-height:1.25; }
+dt { font-weight:bold; }
+dd { margin:0 0 8px; }
+table { width:100%; border-collapse:collapse; }
+th, td { border:1px solid #66666c; padding:8px 12px; text-align:left; }
+th { background:var(--panel); }
+.science { list-style:none; padding:0; }
+.science li { background:var(--panel); margin:6px 0; padding:6px 12px; border-left:12px solid; }
+.red { border-color:#d94141; } .green { border-color:#4caf50; } .gray { border-color:#9a9a9a; }
+.blue { border-color:#3d9be0; } .purple { border-color:#a45ad1; } .yellow { border-color:#e8c93a; }
+iframe { max-width:100%; }
+footer { background:var(--steel); text-align:center; padding:15px; }
+.gear { float:right; width:120px; max-width:30%; margin:0 0 10px 20px; }
